@@ -112,7 +112,9 @@ pub fn main() !void {
     } else {
         print("command: none\n", .{});
     }
-}```
+}
+```
+
 
 ### Subcommands
 
